@@ -28,7 +28,7 @@ Claude reads your website, searches for press, citations and people who use your
 
 ## What you get
 
-| | |
+| You get | |
 |---|---|
 | **The video** | 40-60 seconds, 1080x1350, music written for it and timed to the pages |
 | **The silent copy** | for adding a song you have the rights to |
@@ -40,12 +40,12 @@ Claude reads your website, searches for press, citations and people who use your
 The same year in each look, with sound. Click one to watch.
 
 <table><tr>
-<td align="center"><a href="media/films/studio.mp4"><img src="media/films/studio.jpg" width="130" alt="studio"><br><b>studio</b></a></td>
-<td align="center"><a href="media/films/poster.mp4"><img src="media/films/poster.jpg" width="130" alt="poster"><br><b>poster</b></a></td>
-<td align="center"><a href="media/films/letters.mp4"><img src="media/films/letters.jpg" width="130" alt="letters"><br><b>letters</b></a></td>
-<td align="center"><a href="media/films/night.mp4"><img src="media/films/night.jpg" width="130" alt="night"><br><b>night</b></a></td>
-<td align="center"><a href="media/films/candy.mp4"><img src="media/films/candy.jpg" width="130" alt="candy"><br><b>candy</b></a></td>
-<td align="center"><a href="media/films/field.mp4"><img src="media/films/field.jpg" width="130" alt="field"><br><b>field</b></a></td>
+<td align="center"><a href="https://cdn.jsdelivr.net/gh/ningkko/year-in-review-video@main/media/films/studio.mp4"><img src="media/films/studio.jpg" width="130" alt="studio"><br><b>studio</b></a></td>
+<td align="center"><a href="https://cdn.jsdelivr.net/gh/ningkko/year-in-review-video@main/media/films/poster.mp4"><img src="media/films/poster.jpg" width="130" alt="poster"><br><b>poster</b></a></td>
+<td align="center"><a href="https://cdn.jsdelivr.net/gh/ningkko/year-in-review-video@main/media/films/letters.mp4"><img src="media/films/letters.jpg" width="130" alt="letters"><br><b>letters</b></a></td>
+<td align="center"><a href="https://cdn.jsdelivr.net/gh/ningkko/year-in-review-video@main/media/films/night.mp4"><img src="media/films/night.jpg" width="130" alt="night"><br><b>night</b></a></td>
+<td align="center"><a href="https://cdn.jsdelivr.net/gh/ningkko/year-in-review-video@main/media/films/candy.mp4"><img src="media/films/candy.jpg" width="130" alt="candy"><br><b>candy</b></a></td>
+<td align="center"><a href="https://cdn.jsdelivr.net/gh/ningkko/year-in-review-video@main/media/films/field.mp4"><img src="media/films/field.jpg" width="130" alt="field"><br><b>field</b></a></td>
 </tr></table>
 
 ![Six looks, one per row: opening, three pages, the publications page and the ending](media/looks.png)
