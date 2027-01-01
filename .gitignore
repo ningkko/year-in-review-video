@@ -1,0 +1,4 @@
+__pycache__/
+.yearfilm/
+*.pyc
+.DS_Store

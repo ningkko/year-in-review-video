@@ -1,0 +1,22 @@
+{
+  "_note": "Invented person and invented numbers. It shows the format; never copy its facts.",
+  "year": 2026,
+  "style": "field",
+  "opening": {"type": "title"},
+  "cards": [
+    {"type": "number", "bg": "main", "secs": 1.5, "month": 1, "big": "Nairobi", "unit": "I taught reef survey", "caption": "to 24 students for a semester.", "picture": {"kind": "people", "n": 24}, "source": "example"},
+    {"type": "number", "bg": "soft", "secs": 1.25, "month": 3, "big": "Passed", "unit": "my dive instructor exam", "picture": {"kind": "checks", "n": 2}, "source": "example"},
+    {"type": "number", "bg": "second", "secs": 2.5, "month": 5, "big": "Reef Lab", "unit": "I started a nonprofit", "caption": "so every coast can map its own reef.", "picture": {"kind": "stage"}, "big_moment": true, "source": "example"},
+    {"type": "number", "bg": "paper", "secs": 1.5, "month": 7, "big": "Book", "unit": "chapter out", "caption": "on reef mapping, by invitation.", "picture": {"kind": "book"}, "source": "example"},
+    {"type": "number", "bg": "ink", "secs": 2, "label": "In 2026", "big": "9", "unit": "reefs mapped", "caption": "across Kenya, Fiji and Belize.", "names": ["Watamu   Diani", "Suva   Beqa", "Taveuni   Kadavu", "Glover’s   Turneffe", "Lighthouse"], "source": "example"},
+    {"type": "flash", "title": "Who uses the maps", "items": ["Coral Coast Authority", "Island Fisheries Board", "Blue Water Trust"], "source": "example"},
+    {"type": "number", "bg": "main", "secs": 2.5, "month": 10, "big": "640", "unit": "sign-ups for 90 places", "caption": "at our first field school.", "picture": {"kind": "dots", "n": 640, "hit": 90}, "big_moment": true, "source": "example"},
+    {"type": "breakdown", "bg": "paper", "secs": 2.5, "big": "11", "unit": "publications in 2026", "rows": [[5, "on mapping reefs"], [4, "on warming water"], [2, "on fishing"]], "source": "example"},
+    {"type": "number", "bg": "main", "secs": 2, "label": "So far", "big": "1,200+", "unit": "citations", "caption": "of my papers.", "picture": {"kind": "links"}, "source": "example"},
+    {"type": "groups", "bg": "ink", "secs": 3, "title": "The people behind Reef Lab", "groups": [{"label": "Team from", "items": ["Coast University", "Lagoon College", "Harbor Institute", "Island Tech"]}, {"label": "Advisors from", "items": ["Sea Museum", "Deep Water Lab"]}], "source": "example"},
+    {"type": "months", "bg": "main", "secs": 4, "title": "My 2026", "rows": [["Jan", "Taught reef survey in Nairobi"], ["Feb", "Mapped two reefs in Watamu"], ["Mar", "Passed my dive instructor exam"], ["Apr", "Paper out on warming water"], ["May", "Started Reef Lab"], ["Jun", "Talk at the ocean conference"], ["Jul", "Book chapter out"], ["Aug", "Six weeks at sea in Fiji"], ["Sep", "Two parks adopted our maps"], ["Oct", "640 sign-ups for our field school"], ["Nov", "First 90 students certified"], ["Dec", "Ninth reef mapped"]], "source": "example"},
+    {"type": "list", "bg": "second", "secs": 3, "title": "More to come in 2027", "rows": [["Feb", "Belize", "Second field school"], ["May", "Nairobi", "Open maps, version two"], ["Sep", "Suva", "A reef station of our own"]], "foot": "Come dive with us", "source": "example"}
+  ],
+  "ending": {"name": "Maya Otieno", "line": "Marine biologist. Founder, Reef Lab.", "links": ["@example on X", "example.org"], "secs": 3.5},
+  "music": {}
+}
